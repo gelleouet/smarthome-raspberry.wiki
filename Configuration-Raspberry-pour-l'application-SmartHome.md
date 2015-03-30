@@ -27,3 +27,4 @@ Fichier `/etc/inittab` : commenter les lignes
 >     cd smarthome
 >     chmod +x install.sh
 >     ./install.sh
+>     sudo reboot
