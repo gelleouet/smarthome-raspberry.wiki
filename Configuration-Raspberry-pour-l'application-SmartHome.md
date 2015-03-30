@@ -2,10 +2,19 @@ La suite de cet article repose sur une installation d'une distribution Raspbian.
 
 # Configuration Linux
 
-1 Chargement des modules au démarrage
-Fichier /etc/modules
-    w1-therm
-    w1-gpio
-2 Configuration device tree (Linux Kernel >= 3.18)
-Fichier /boot/config.txt
-    dtoverlay=w1-gpio,gpiopin=4
+#### Chargement des modules au démarrage  
+Fichier `/etc/modules`   
+>     w1-therm   
+>     w1-gpio
+
+#### Configuration device tree (Linux Kernel >= 3.18)  
+Fichier `/boot/config.txt`   
+>     dtoverlay=w1-gpio,gpiopin=4
+
+#### Désactivation de la console série  
+Fichier `/boot/cmdline.txt`   
+>     dwc_otg.lpm_enable=0 console=tty1 root=/dev/mmcblk0p6 rootfstype=ext4 elevator=deadline rootwait  
+
+Fichier `/etc/inittab` : commenter les lignes
+>     ####T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100  
+>     ##T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100  
