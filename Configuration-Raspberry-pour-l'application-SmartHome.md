@@ -18,3 +18,12 @@ Fichier `/boot/cmdline.txt`
 Fichier `/etc/inittab` : commenter les lignes
 >     ####T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100  
 >     ##T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100  
+
+# Installation SmartHome-Raspberry
+
+#### Clone dépôt github
+>     cd ~
+>     git clone https://github.com/gelleouet/smarthome-raspberry.git smarthome  
+>     cd smarthome
+>     chmod +x install.sh
+>     ./install.sh
