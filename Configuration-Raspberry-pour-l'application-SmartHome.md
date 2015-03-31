@@ -28,3 +28,6 @@ Fichier `/etc/inittab` : commenter les lignes
 >     chmod +x install.sh
 >     ./install.sh
 >     sudo reboot
+
+
+[Retourner à l'application SmartHome](https://www.jdevops.com/smarthome)
