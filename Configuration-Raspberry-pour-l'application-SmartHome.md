@@ -19,6 +19,10 @@ Fichier `/etc/inittab` : commenter les lignes
 >     ####T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100  
 >     ##T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100  
 
+#### Configuration OpenZWave
+fichier `/etc/environnement`
+>     LD_LIBRARY_PATH=/usr/local/lib
+
 # Installation SmartHome-Raspberry
 
 #### Clone dépôt github
