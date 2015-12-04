@@ -20,8 +20,15 @@ Fichier `/etc/inittab` : commenter les lignes
 >     ##T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100  
 
 #### Configuration OpenZWave
-fichier `/etc/environnement`
+Fichier `/etc/environnement`
 >     LD_LIBRARY_PATH=/usr/local/lib
+
+#### Configuration ports USB
+Fichier `/etc/udev/rules.d/98-usb-serial.rules`
+>     # Stick USB ZWave sur port ttyUSB10
+>     SUBSYSTEM=="tty", ATTRS{idVendor}=="0658", ATTRS{idProduct}=="0200", SYMLINK+="ttyUSB10"
+>     # Arduino sur port ttyUSB11
+>     SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", ATTRS{idProduct}=="0043", SYMLINK+="ttyUSB11"
 
 # Installation SmartHome-Raspberry
 
