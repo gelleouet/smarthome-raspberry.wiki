@@ -30,6 +30,10 @@ Fichier `/etc/udev/rules.d/98-usb-serial.rules`
 >     # Arduino sur port ttyUSB11
 >     SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", SYMLINK+="ttyUSB11"
 
+#### Installation programmes divers
+>     apt-get install git
+>     apt-get install htop
+
 # Installation SmartHome-Raspberry
 
 #### Clone dépôt github
