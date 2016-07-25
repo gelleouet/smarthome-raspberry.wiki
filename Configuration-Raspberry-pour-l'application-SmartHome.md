@@ -33,6 +33,7 @@ Fichier `/etc/udev/rules.d/98-usb-serial.rules`
 #### Installation programmes divers
 >     apt-get install git
 >     apt-get install htop
+>     dpkg-reconfigure locales
 
 # Installation SmartHome-Raspberry
 
