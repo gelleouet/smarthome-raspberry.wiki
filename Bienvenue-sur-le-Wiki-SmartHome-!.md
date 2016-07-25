@@ -7,3 +7,9 @@
 Une image Raspbian pré-configurée est disponible en téléchargement.
 
 Suivre la procédure suivante pour l'installer sur une carte SD : [Raspbian SD Install]( http://raspbian-france.fr/creez-carte-sd-raspbian-raspberry-pi-windows/)
+
+La distribution est préconfiguée avec :
+* Clavier et langue en français
+* Serveur SSH
+* Application Smarthome développée en Node.JS et exécutée à chaque démarrage du Raspberry
+* Programme Monit pour détecter les arrêts de l'application Smarthome et le redémarrer automatiquement
