@@ -1,6 +1,6 @@
 La suite de cet article repose sur une installation d'une distribution Raspbian.
 
-> **Cet article n'est plus utile car une distribution Raspbian pré-configurée est en téléchargement sur la [page suivante](https://github.com/gelleouet/smarthome-raspberry/wiki/Bienvenue-sur-le-Wiki-SmartHome-!)**
+**Cet article n'est plus utile car une distribution Raspbian pré-configurée est en téléchargement sur la [page suivante](https://github.com/gelleouet/smarthome-raspberry/wiki/Bienvenue-sur-le-Wiki-SmartHome-!)**
 
 
 
