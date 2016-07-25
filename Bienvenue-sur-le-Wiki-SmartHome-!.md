@@ -10,6 +10,8 @@ Suivre la procédure suivante pour l'installer sur une carte SD : [Raspbian SD I
 
 La distribution est préconfiguée avec :
 * Clavier et langue en français
+* Module 1-Wire 
 * Serveur SSH
 * Application Smarthome développée en Node.JS et exécutée à chaque démarrage du Raspberry
-* Programme Monit pour détecter les arrêts de l'application Smarthome et le redémarrer automatiquement
+* Monit pour détecter les arrêts de l'application Smarthome et le redémarrer automatiquement
+* NGinx pour consulter facilement les logs Smarthome
