@@ -1,7 +1,5 @@
 [Retourner à l'application SmartHome](https://www.jdevops.com/smarthome)
 
-# Sommaire
-
 ## [1. Installation sur Raspberry]()
 
 Une image Raspbian pré-configurée est disponible en téléchargement [2016-05-27-raspbian-jessie-smarthome](https://drive.google.com/open?id=0B7zpduiD9LUfZkYyN0JiTFg2RUU)
