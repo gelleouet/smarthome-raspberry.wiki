@@ -8,12 +8,17 @@ La suite de cet article repose sur une installation d'une distribution Raspbian.
 
 #### Chargement des modules au démarrage  
 Fichier `/etc/modules`   
+>     snd-bcm2835
 >     w1-therm   
 >     w1-gpio
+>     i2c-bcm2708
+>     i2c-dev
 
 #### Configuration device tree (Linux Kernel >= 3.18)  
 Fichier `/boot/config.txt`   
 >     dtoverlay=w1-gpio,gpiopin=4
+>     dtparam=i2c1=on
+>     dtparam=i2c_arm=on
 
 #### Désactivation de la console série  
 Fichier `/boot/cmdline.txt`   
@@ -35,6 +40,7 @@ Fichier `/etc/udev/rules.d/98-usb-serial.rules`
 >     SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", SYMLINK+="ttyUSB11"
 
 #### Installation programmes divers
+>     apt-get install i2c-tools
 >     apt-get install git
 >     apt-get install htop
 >     dpkg-reconfigure locales
