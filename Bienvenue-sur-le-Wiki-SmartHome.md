@@ -10,6 +10,7 @@ La distribution est préconfiguée avec :
 * Clavier et langue en français
 * Timezone Europe/Paris
 * Modules 1-Wire et I2C
+* Ports USB préconfigurés pour Arduino Mega (ttyUSB11), clé USB ZWave.me (ttyUSB10) et un téléinfo (ttyAMA0)
 * Serveur SSH
 * Application Smarthome développée en Node.JS et exécutée à chaque démarrage du Raspberry
 * Monit pour détecter les arrêts de l'application Smarthome et le redémarrer automatiquement
