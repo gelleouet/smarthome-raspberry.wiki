@@ -12,9 +12,7 @@ La distribution est préconfiguée avec :
 * Serveur SSH
 * Application Smarthome développée en Node.JS et exécutée à chaque démarrage du Raspberry
 * Monit pour détecter les arrêts de l'application Smarthome et le redémarrer automatiquement
-* Nginx pour consulter facilement les logs Smarthome
 
-Pour finaliser l'installation, il faut renseigner les informations de connexion à l'application Web. Pour cela, je n'ai pas encore de moyen facile, il faut se connecter en SSH et en root exécuter la commande suivante :
-`/opt/smarthome/config.sh`
+Pour finaliser l'installation, il faut renseigner les informations de connexion à l'application Web. Pour cela, il suffit d'ouvrir le fichier "smarthome" situé à la racine sur la carte SD (partition boot). Cette partition est lisible depuis n'importe quel OS (Windows, Linux, etc).
 
-Renseigner votre adresse mail, le "applicationId" que vous trouvez sur votre page profil smarthome et optionnellement le modèle du Raspberry. Redémarrez le Raspberry.
+Renseigner votre adresse mail (à la place de "insert_here_username"), le "applicationId" (à la place de "insert_here_application_id") que vous trouvez sur votre page [profil smarthome](https://www.jdevops.com/smarthome/profil/profil) et optionnellement le modèle du Raspberry. Redémarrez le Raspberry.
