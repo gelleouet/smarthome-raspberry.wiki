@@ -2,7 +2,7 @@
 
 ## [1. Installation sur Raspberry]()
 
-Une image Raspbian pré-configurée est disponible en téléchargement [2016-05-27-raspbian-jessie-smarthome](https://drive.google.com/open?id=0B7zpduiD9LUfZkYyN0JiTFg2RUU)
+Une image Raspbian pré-configurée est disponible en téléchargement [2018-02-06-raspbian-jessie-smarthome](https://drive.google.com/open?id=0B7zpduiD9LUfZkYyN0JiTFg2RUU)
 
 Suivre la procédure suivante pour l'installer sur une carte SD : [Raspbian SD Install]( http://raspbian-france.fr/creez-carte-sd-raspbian-raspberry-pi-windows/)
 
