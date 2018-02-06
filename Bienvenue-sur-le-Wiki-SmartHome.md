@@ -8,7 +8,8 @@ Suivre la procédure suivante pour l'installer sur une carte SD : [Raspbian SD I
 
 La distribution est préconfiguée avec :
 * Clavier et langue en français
-* Module 1-Wire 
+* Timezone Europe/Paris
+* Modules 1-Wire et I2C
 * Serveur SSH
 * Application Smarthome développée en Node.JS et exécutée à chaque démarrage du Raspberry
 * Monit pour détecter les arrêts de l'application Smarthome et le redémarrer automatiquement
@@ -16,3 +17,5 @@ La distribution est préconfiguée avec :
 Pour finaliser l'installation, il faut renseigner les informations de connexion à l'application Web. Pour cela, il suffit d'ouvrir le fichier "smarthome" situé à la racine de la carte SD (partition boot). Cette partition est lisible depuis n'importe quel OS (Windows, Linux, etc).
 
 Renseigner votre adresse mail (à la place de "insert_here_username"), le "applicationId" (à la place de "insert_here_application_id") que vous trouvez sur votre page [profil smarthome](https://www.jdevops.com/smarthome/profil/profil) et optionnellement le modèle du Raspberry (ne supprimez surtout pas les "). Insérez votre carte SD dans le Raspberry et démarrez le !
+
+Ensuite, il faudra activer le Raspberry depuis l'application Web. Ceci permet de bloquer toute tentative de connexion frauduleuse. Aller sur la page [Agents](https://www.jdevops.com/smarthome/agent/agents) et cliquer sur le bouton "Activer" du nouvel agent.
