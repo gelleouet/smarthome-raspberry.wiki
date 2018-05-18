@@ -38,6 +38,8 @@ Fichier `/etc/udev/rules.d/98-usb-serial.rules`
 >     SUBSYSTEM=="tty", ATTRS{idVendor}=="0658", ATTRS{idProduct}=="0200", SYMLINK+="ttyUSB10"
 >     # Arduino sur port ttyUSB11
 >     SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", SYMLINK+="ttyUSB11"
+>     # RFXCOM sur port ttyUSB12
+>     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", SYMLINK+="ttyUSB12"
 
 #### Installation programmes divers
 >     apt-get install i2c-tools
