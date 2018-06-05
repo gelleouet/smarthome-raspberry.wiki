@@ -47,7 +47,7 @@ Fichier `/etc/udev/rules.d/98-usb-serial.rules`
 >     apt-get install git
 >     apt-get install htop
 >     dpkg-reconfigure locales
->     dpkg-reconfigure keyboard
+>     dpkg-reconfigure keyboard-configuration
 >     dpkg-reconfigure tzdata
 
 # Installation SmartHome-Raspberry
