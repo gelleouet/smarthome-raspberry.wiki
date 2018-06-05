@@ -42,6 +42,7 @@ Fichier `/etc/udev/rules.d/98-usb-serial.rules`
 >     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", SYMLINK+="ttyUSB12"
 
 #### Installation programmes divers
+>     apt-get update
 >     apt-get install i2c-tools
 >     apt-get install git
 >     apt-get install htop
