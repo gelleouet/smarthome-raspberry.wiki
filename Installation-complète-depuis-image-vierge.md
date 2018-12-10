@@ -101,7 +101,7 @@ Maintenir la compatibilité avec ancienne version de NodeJS (changement nom exé
 > cd  /opt  
 > mkdir smarthome  
 > cd /opt/smarthome  
-> git clone https://github.com/gelleouet/smarthome-raspberry.git
+> git clone https://github.com/gelleouet/smarthome-raspberry.git .
 
 Branchement sur la branche "stretch" (compatible distribution stretch)
 > git checkout stretch
