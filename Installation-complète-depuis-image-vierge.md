@@ -104,15 +104,13 @@ Maintenir la compatibilité avec ancienne version de NodeJS (changement nom exé
 > cd /opt  
 > git clone https://github.com/OpenZWave/open-zwave.git  
 > cd open-zwave  
-> make  
+> PREFIX=/usr/local make  
 > make install  
 > cd /opt  
 > npm install openzwave-shared
 
 Editer le fichier /etc/environment et rajouter la ligne
 > LD_LIBRARY_PATH=/usr/local/lib
-
-
 
 
 ### Installation programme BeMyHomeSmart
