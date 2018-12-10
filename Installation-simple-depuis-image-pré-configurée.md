@@ -1,4 +1,5 @@
 Ce type d'installation simplifiée permet de démarrer rapidement un nouveau Raspberry en copiant simplement une image Raspbian pré-configurée. Il n'y a pas besoin de se connecter sur le Raspberry pour installer les modules ou paquets : tout est déjà fait. Par contre, pour ceux qui veulent patcher système fonctionnel, il faut passer par la [procédure manuelle](https://github.com/gelleouet/smarthome-raspberry/wiki/Installation-compl%C3%A8te-depuis-image-vierge).
+**Cette image est basée sur une Raspbian Lite, donc sans environnement graphique**
 
 Images Raspbian pré-configurées disponibles en téléchargement :
 * [2018-02-06-raspbian-jessie-smarthome](https://s3.eu-west-3.amazonaws.com/bemyhomesmart/iso/2016-05-27-raspbian-jessie-smarthome.zip). !! Ne fonctionne pas sur le Raspberry 3 B+ => utiliser la version stretch 
