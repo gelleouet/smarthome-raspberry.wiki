@@ -1,3 +1,5 @@
+[Documentation de l'application Web](https://github.com/gelleouet/smarthome-application/wiki)
+
 ## Installation
 
 Vous pouvez installer le programme BeMyHomeSmart sur un Raspberry de 2 manières :
