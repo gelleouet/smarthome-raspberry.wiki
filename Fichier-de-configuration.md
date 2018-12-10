@@ -1,3 +1,5 @@
+## Template
+
 {   
      "username" : "insert_here_username",  
      "applicationKey" : "insert_here_application_id",  
@@ -22,7 +24,7 @@
   "zwavePort": "/dev/ttyUSB10",  
   "arduinoPort": "/dev/ttyUSB11",  
   "rfxcomPort": "/dev/ttyUSB12",  
-  "teleinfoPort": "/dev/ttyAMA0",  
+  "teleinfoPort": "/dev/ttyUSB0",  
   "frequences": {  
     "smarthome.automation.deviceType.Temperature": 300,  
     "smarthome.automation.deviceType.Humidite": 300,  
@@ -31,3 +33,18 @@
   }  
 }  
 
+## GPIO
+
+## I2C
+
+## RFXCom
+
+## ZWave
+
+## Teleinfo TIC
+
+Test d'un port pour relever les trames
+> stty -F /dev/ttyAMA0 1200 sane evenp parenb cs7 -crtscts  
+> cat /dev/ttyUSB0
+
+## Arduino
