@@ -59,6 +59,13 @@ Montage image virtuelle pour créer une image Raspbian personnalisée
 Pour utiliser cette commande et créer des images, [suivre la procédure](https://github.com/b-s101/build-raspberrypi-image/blob/master/cross-mod/mod.sh)  
 > apt-get install kpartx  
 
+Librairie OpenZwave (protocole domotique). **Optionnel **: si vous n'utilisez pas ce protocole, pas besoin de lancer l'installation car le temps de compilation est assez long. Et puis, vous pourrez toujours le faire le jour où vous rajoutez une  extension USB.
+> cd /opt  
+> git clone https://github.com/OpenZWave/open-zwave.git  
+> cd open-zwave  
+> make  
+> make install  
+
 ### Installation des modules NodeJS
 
 > cd /opt  
@@ -90,6 +97,9 @@ Permet d'accéder à un terminal depuis l'application web en passant par un webs
 
 Base de données JavaScript : gestionnaire offline
 > npm install lokijs
+
+Module Open-ZWave. A n'installer que si vous avez installé la librairie Open-ZWave
+> npm install openzwave-shared
 
 
 Maintenir la compatibilité avec ancienne version de NodeJS (changement nom exécutable)
