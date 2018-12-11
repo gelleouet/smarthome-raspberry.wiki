@@ -91,6 +91,10 @@ Permet d'accéder à un terminal depuis l'application web en passant par un webs
 Base de données JavaScript : gestionnaire offline
 > npm install lokijs
 
+Tests unitaires
+> npm install mocha  
+> npm install chai  
+
 Module Open-ZWave. A n'installer que si vous avez installé la librairie Open-ZWave
 > npm install openzwave-shared
 
