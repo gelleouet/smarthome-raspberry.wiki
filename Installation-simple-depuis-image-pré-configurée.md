@@ -2,8 +2,8 @@ Ce type d'installation simplifiée permet de démarrer rapidement un nouveau Ras
 **Cette image est basée sur une Raspbian Lite, donc sans environnement graphique**
 
 Images Raspbian pré-configurées disponibles en téléchargement :
-* [2018-02-06-raspbian-jessie-smarthome](https://s3.eu-west-3.amazonaws.com/bemyhomesmart/iso/2016-05-27-raspbian-jessie-smarthome.zip). !! Ne fonctionne pas sur le Raspberry 3 B+ => utiliser la version stretch 
-* [2018-04-18-raspbian-stretch-smarthome]
+* [2018-02-06-raspbian-jessie-smarthome](https://bemyhomesmart.s3.eu-west-3.amazonaws.com/iso/2016-05-27-raspbian-jessie-smarthome.zip). !! Ne fonctionne pas sur le Raspberry 3 B+ => utiliser la version stretch 
+* [2018-04-18-raspbian-stretch-smarthome](https://bemyhomesmart.s3.eu-west-3.amazonaws.com/iso/2018-04-18-raspbian-stretch-smarthome.zip)
 
 Suivre la procédure suivante pour l'installer sur une carte SD : [Raspbian SD Install]( http://raspbian-france.fr/creez-carte-sd-raspbian-raspberry-pi-windows/)
 
