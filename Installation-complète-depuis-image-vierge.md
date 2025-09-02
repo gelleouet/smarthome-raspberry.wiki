@@ -96,7 +96,7 @@ Tests unitaires
 > npm install chai  
 
 Module Open-ZWave. A n'installer que si vous avez installé la librairie Open-ZWave
-> npm install openzwave-shared@1.7.2
+> npm install openzwave-shared@1.3.4
 
 
 Maintenir la compatibilité avec ancienne version de NodeJS (changement nom exécutable)
@@ -106,12 +106,12 @@ Maintenir la compatibilité avec ancienne version de NodeJS (changement nom exé
 
 **Optionnel **: si vous n'utilisez pas ce protocole, pas besoin de lancer l'installation car le temps de compilation est assez long. Et puis, vous pourrez toujours le faire le jour où vous rajoutez une  extension USB.
 > cd /opt  
-> git clone https://github.com/OpenZWave/open-zwave.git  
+> télécharger repo open-zwave 1.5
 > cd open-zwave  
 > PREFIX=/usr/local make  
 > make install  
 > cd /opt  
-> npm install openzwave-shared@1.7.2
+> npm install openzwave-shared@1.3.4
 
 Editer le fichier /etc/environment et rajouter la ligne
 > LD_LIBRARY_PATH=/usr/local/lib
