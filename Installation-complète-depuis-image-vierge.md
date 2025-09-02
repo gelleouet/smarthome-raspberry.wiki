@@ -96,7 +96,7 @@ Tests unitaires
 > npm install chai  
 
 Module Open-ZWave. A n'installer que si vous avez installé la librairie Open-ZWave
-> npm install openzwave-shared
+> npm install openzwave-shared@1.7.2
 
 
 Maintenir la compatibilité avec ancienne version de NodeJS (changement nom exécutable)
@@ -111,7 +111,7 @@ Maintenir la compatibilité avec ancienne version de NodeJS (changement nom exé
 > PREFIX=/usr/local make  
 > make install  
 > cd /opt  
-> npm install openzwave-shared
+> npm install openzwave-shared@1.7.2
 
 Editer le fichier /etc/environment et rajouter la ligne
 > LD_LIBRARY_PATH=/usr/local/lib
