@@ -116,6 +116,9 @@ Maintenir la compatibilité avec ancienne version de NodeJS (changement nom exé
 Editer le fichier /etc/environment et rajouter la ligne
 > LD_LIBRARY_PATH=/usr/local/lib
 
+Si erreur au démarrage de type "libopenzwave.so : cannot open shared object file: No such file or directory", lancer la commande
+> sudo ldconfig
+
 
 ### Installation programme BeMyHomeSmart
 
